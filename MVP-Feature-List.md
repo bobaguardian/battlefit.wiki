@@ -1,4 +1,4 @@
-BattleFit is a gamified workout tracker to motivate people to stay fit.  Users to create custom exercises, keep logs of the exercises they've done and use these exercises to battle monsters with or without friends.
+BattleFit is a gamified workout tracker to motivate people to stay fit.  Users to create custom exercises, keep logs of the exercises they've done and use these exercises to battle monsters with or without friends.  This application is inspired by Habitica and WorkIt.
 
 ## 1. New account creation, log in, log out, guest/demo login
 * Users can sign up, log in, and log out.
