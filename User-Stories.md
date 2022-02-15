@@ -72,3 +72,11 @@
   * Upon clicking the logs link on the navigation bar, I want to see a delete button next to each log
   * Upon clicking the button, and submitting a confirmation, I should see that the log was removed from the list of logs
     * So that I can remove logs that I've made before.
+
+# BONUS
+
+## Friends
+
+## Battles
+
+## Monster Dex
