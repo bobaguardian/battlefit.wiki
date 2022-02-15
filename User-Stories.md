@@ -1,14 +1,12 @@
-# User Stories
-
-
-### Sign up
+# Users
+## Sign up
 - As an unregistered user, I want to be able to sign up for a website via the sign up link
 	- When I'm on that sign up page, I would like to add my username, email, password, and optionally add a profile image
 		* I would like the website to log me in upon a successful completion. 
             * When I enter invalid information in the signup form, I would like the website to inform me of the validations I failed to pass 
             
 
-### Login
+## Login
  - As a registered user, I would like to be able to login via the login form.
 	 - When I'm on the login page
         * I would like to enter my email and password
@@ -17,20 +15,20 @@
     * I would like the website to inform me of the validations I failed to pass and repopulate the form with valid entries except my password
 
 
-### Demo User
+## Demo User
  * As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
     * When I'm on either the /signup or /login pages:
         - I can click on a Demo User button to log me in and allow me access as a normal user.
            * So that I can test the site's features and functionality without needing to stop and enter credentials.
 
-### Log Out
+## Log Out
  * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
 	 * While on any page of the site:
 		 * I can log out of my account and be redirected to the splash page.
 			 * So that I can easily log out to keep my information secure.
 
 
-### Exercises
+# Exercises
 * C: As a logged in user, I want to see an add exercise button
   * Upon clicking the button, I want to see a form to enter details for that exercise: name, muscle group, description (optional), image (optional)
   * Upon submission, I should be able to see my new exercises added to the list of exercises organized by muscle group and an alert saying it was added
@@ -50,7 +48,7 @@
   * Upon clicking the button, and submitting a confirmation, I should see that the exercise was removed from the list of exercises
     * So that I can remove exercises I no longer need
 
-### Logs
+# Logs
 * C: As a logged in user, I want to see an add a log button so that I can add an exercise log for that day
   * Upon clicking the button, I want to see a form to enter details for the log: select an exercise and unit, comment (optional), image (optional), date (optional, default=today)
   * Upon submission, I should be able to see my new log added to the list of logs
