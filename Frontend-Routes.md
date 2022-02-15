@@ -3,16 +3,15 @@
 ### `/` if user session does not exist
 
 * Splash page for logged out user
-* Displays log in and sign up buttons
+* Displays log in and sign up buttons that open modals
 
 
-### `/` if user session exists this is the same as /exercises
-
+## if user session exists
 ### `/exercises`
-* List of transaction records related to session user's bills/expenses
+* List of all exercises organized by muscle group
 
 ### `/logs`
-* List of friends and balances
+* List of user's logs organized by date (most recent)
 
 
 
