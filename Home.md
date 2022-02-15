@@ -1,4 +1,4 @@
-Welcome to the battlefit wiki!
+Welcome to the BattleFit Wiki!
 
 BattleFit is a gamified workout tracker to motivate people to stay fit. Users to create custom exercises, keep logs of the exercises they've done and use these exercises to battle monsters with or without friends. This application is inspired by Habitica and WorkIt.
 
