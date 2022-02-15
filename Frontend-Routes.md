@@ -13,5 +13,8 @@
 ### `/logs`
 * List of user's logs organized by date (most recent)
 
+### `/logout`
+* Logs the user out of the site
+
 
 
