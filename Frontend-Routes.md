@@ -8,7 +8,10 @@
 
 ## if user session exists
 ### `/exercises`
-* List of all exercises organized by muscle group
+* List of muscle groups
+
+### `/exercises/:muscleGroup`
+* List of exercises in that specified muscle group
 
 ### `/logs`
 * List of user's logs organized by date (most recent)
