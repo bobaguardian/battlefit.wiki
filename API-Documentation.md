@@ -1,8 +1,9 @@
 This web app uses the following API routes.
 
 # Exercises
-* Any user can see a list of exercises organized by muscle group
+* Any user can see a list of all exercises and exercises organized by muscle group
   * `GET /api/exercises`
+  * `GET /api/exercises/:muscleGroup`
 * A logged in user may add, edit, or delete their own exercise
   * `POST /api/exercises`
   * `PUT /api/exercises/:exerciseId`
