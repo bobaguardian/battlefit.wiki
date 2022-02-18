@@ -57,6 +57,7 @@
 | ------------- | ------------- | ------------- |
 | id            | integer       | not null, primary key  | 
 | name  | string(100) | not null  |
+| level| integer | not null, default=1  |
 | image | string | not null  |
 | description  | string | not null  |
 
