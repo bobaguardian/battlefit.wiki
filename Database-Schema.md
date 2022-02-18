@@ -29,7 +29,8 @@
 | user_id      | integer       | not null, foreign key  | 
 | exercise_id  | integer       | not null, foreign key  |
 | unit_id      | integer | not null, foreign key  |
-| date  	| datetime	|    not null, default = now     |
+| unit_count     | integer | not null |
+| date  	| date	|    not null, default = now     |
 | comment	| text   | nullable  |
 
 * `user_id` references `users` table
