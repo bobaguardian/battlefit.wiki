@@ -11,7 +11,7 @@ BattleFit is a gamified workout tracker to motivate people to stay fit.  Users t
 * Logged in users can add (CREATE) exercises
 * Logged in users can see (READ) a list of exercises organized by muscle group
 * Logged in users can edit (UPDATE) an exercise
-* Logged in users can remove (DELETE) friends
+* Logged in users can remove (DELETE) exercises
 
 ## 3. Logs
 * Logged in users can add (CREATE) a log - a record of exercise they did for that moment
