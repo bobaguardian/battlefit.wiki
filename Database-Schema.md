@@ -77,16 +77,6 @@
 * `exercise_id` references `exercises` table
 
 
-# battle_exercises - many to many join table between monsters and battles
-| Column Name   | Data Type     | Details |
-| ------------- | ------------- | ------------- |
-| id            | integer       | not null, primary key  | 
-| battle_id      | integer       | not null, foreign key  | 
-| exercise_id  | integer       | not null, foreign key  | 
-
-* `battle_id` references `battles` table
-* `exercise_id` references `exercises` table
-
 # friends - many to many self join with `users` table
 | Column Name   | Data Type     | Details |
 | ------------- | ------------- | ------------- |
