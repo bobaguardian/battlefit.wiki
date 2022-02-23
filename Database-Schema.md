@@ -51,7 +51,7 @@
 | id            | integer       | not null, primary key  | 
 | name        | string(50)      | not null  | 
 
-# BONUS
+
 # monsters
 | Column Name   | Data Type     | Details |
 | ------------- | ------------- | ------------- |
@@ -68,14 +68,22 @@
 | id            | integer       | not null, primary key  | 
 | user_id      | integer       | not null, foreign key  | 
 | monster_id  | integer       | not null, foreign key  | 
-| exercise_id    | integer       | not null, foreign key  | 
 | date	| datetime	| not null, default=now  |
 | defeated | boolean | not null, default=false  |
 
 * `user_id` references `users` table
 * `monster_id` references `monsters` table
-* `exercise_id` references `exercises` table
 
+# battles_exercises (many to many join table)
+| Column Name   | Data Type     | Details |
+| ------------- | ------------- | ------------- |
+| battle_id      | integer       | not null, foreign key  | 
+| exercise_id  | integer       | not null, foreign key  | 
+
+* `battle_id` references `battles` table
+* `exercises_id` references `exercises` table
+
+# BONUS
 
 # friends - many to many self join with `users` table
 | Column Name   | Data Type     | Details |
