@@ -27,7 +27,7 @@ BattleFit is a gamified workout tracker to motivate people to stay fit.  Users t
 * Logged in users can see (READ) a list of all the monsters they've encountered and whether or not they defeated them.
 
 ## 6. Images
-* Logged in users can add/edit/remove images to their profile and/or exercises
+* Logged in users can add/edit images for their user image and/or exercises
 * Will be implemented with AWS S3
 
 ## 7. Production README
